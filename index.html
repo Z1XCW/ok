@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4Kai?</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+  
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    /* GIF Background */
+    background:url("KEN.gif") no-repeat center center fixed;
+    background-size:cover;
+}
+
+
+.player{
+    width:350px;
+    background:#000000;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 0 25px rgb(255, 1, 1);
+}
+
+.cover{
+    width:220px;
+    height:220px;
+    border-radius:20px;
+    object-fit:cover;
+    box-shadow:0 0 20px rgba(255, 3, 3, 0.918);
+    margin-bottom:20px;
+}
+
+h1{
+    color:white;
+    margin-bottom:10px;
+}
+
+p{
+    color:#bdbdbd;
+    margin-bottom:20px;
+}
+
+audio{
+    width:100%;
+    margin-top:15px;
+}
+
+.open-btn{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    background:#8a2c2c;
+    color:white;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.open-btn:hover{
+    background:#ff0000;
+}
+
+/* POPUP */
+
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.75);
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+.letter{
+    width:500px;
+    max-width:90%;
+    background:#e69696;
+    color:rgb(250, 242, 242);
+    padding:50px;
+    border-radius:40px;
+    box-shadow:0 0 25px rgb(252, 251, 251);
+    text-align:left;
+}
+
+.letter h2{         
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.letter p{
+    color:#ddd;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+.close-btn{
+    width:100%;
+    padding:12px;
+    background:#1DB954;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.close-btn:hover{
+    background:#1ed760;
+}
+</style>
+
+</head>
+<body>
+
+<div class="player">
+
+    <img src="OCUPLE 2.jpg" alt="Album Cover" class="cover">
+
+    <h1>𝓱𝓸𝓵𝓪 :𝓓</h1>
+
+    <!-- Button -->
+    <button class="open-btn" onclick="openLetter()">
+        𝖎 𝖒𝖆𝖉𝖊 𝖙𝖍𝖎𝖘 𝖈𝖔𝖔𝖑 𝖘𝖙𝖚𝖋𝖋✍
+    </button>
+
+    <!-- Music -->
+    <audio id="song" autoplay>
+        <source src="aee50685-1371-490d-9e24-4464c5c6a451-render-trim-1785679407436.mp3" type="audio/mpeg">
+    </audio>
+
+</div>
+
+<!-- Letter Popup -->
+<div class="popup" id="popup">
+
+    <div class="letter">
+
+        <h2> ★  🎀𝓦𝓐𝓦𝓘𝓘𝓟𝓐𝓟𝓞𝓞𝓟𝓔𝓔𝓔🎀  ★
+        </h2>
+
+        <p>
+            𝗵𝗲𝘆 𝗷𝗮𝗺!! 𝘆𝗼𝘂 𝗹𝗶𝗸𝗲 𝘁𝗵𝗲 𝗺𝘂𝘀𝗶𝗰?
+            𝗜’𝘃𝗲 𝗯𝗲𝗲𝗻 𝘁𝗵𝗶𝗻𝗸𝗶𝗻𝗴 𝗮𝗯𝗼𝘂𝘁 𝗱𝗼𝗶𝗻𝗴 𝘁𝗵𝗶𝘀 𝗳𝗼𝗿 𝘀𝘂𝗰𝗵 𝗮 𝗹𝗼𝗻𝗴 𝘁𝗶𝗺𝗲 𝗻𝗼𝘄 𝗔𝗥𝗚𝗛𝗛
+        </p>
+
+        <p>
+            𝐖𝐡𝐢𝐥𝐞 𝐲𝐨𝐮'𝐫𝐞 𝐥𝐢𝐬𝐭𝐞𝐧𝐢𝐧𝐠 𝐭𝐨 𝐭𝐡𝐢𝐬 𝐬𝐨𝐧𝐠, 𝐈 𝐡𝐨𝐩𝐞 𝐲𝐨𝐮 𝐜𝐚𝐧 𝐫𝐞𝐥𝐚𝐱 𝐟𝐨𝐫 𝐚 𝐦𝐨𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐞𝐧𝐣𝐨𝐲 𝐭𝐡𝐞 𝐦𝐮𝐬𝐢𝐜.
+        </p>
+
+        <p>
+        𝗜𝗸 𝘁𝘀 𝘀𝗼 𝗿𝗮𝗻𝗱𝗼𝗺 𝗯𝘂𝘁.. 𝗜 𝗷𝘂𝘀𝘁 𝘄𝗮𝗻𝘁 𝘁𝗼 𝗯𝗲 𝗵𝗼𝗻𝗲𝘀𝘁 𝗮𝗯𝗼𝘂𝘁 𝘀𝗼𝗺𝗲𝘁𝗵𝗶𝗻𝗴. 𝗛𝗶𝗻𝗱𝗶 𝗸𝗼 𝗮𝗹𝗮𝗺 𝗯𝗮𝗸𝗶𝘁 𝗸𝗼 𝗴𝗻𝗮𝗴𝗮𝘄𝗮 𝘁𝗼 𝗿𝗻 𝗽𝗲𝗿𝗼,
+         𝗜 𝗷𝘀 𝘄𝗮𝗻𝗻𝗮 𝘀𝗮𝘆 𝗶𝗺 𝘀𝗼𝗿𝗿𝘆 𝗳𝗼𝗿 𝗴𝗶𝘃𝗶𝗻𝗴 𝘆𝗼𝘂 𝗺𝗶𝘅𝗲𝗱 𝘀𝗶𝗴𝗻𝗮𝗹𝘀 𝗯𝗲𝗳𝗼𝗿𝗲, 𝗜'𝗺 𝘀𝗼𝗿𝗿𝘆 𝗶𝗳 𝗜 𝗵𝘂𝘁 𝘆𝗼𝘂 𝗮 𝗹𝗼𝘁 𝗝𝗮𝗺.
+        </p>
+        <p>
+            
+        </p>
+
+        <p>
+             ❤️
+        </p>
+        <button class="close-btn" onclick="closeLetter()">
+            Continue Listening
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+const song = document.getElementById("song");
+const popup = document.getElementById("popup");
+
+function openLetter(){
+    popup.style.display = "flex";
+    song.play();
+}
+
+function closeLetter(){
+    popup.style.display = "none";
+}
+</script>
+
+</body>
+</html>
